@@ -1,0 +1,64 @@
+//1. Write a C program to print “ Hello World”
+
+#include <stdio.h>
+int main()
+{
+    printf("//Pavani Bansal\n");
+    printf("Hello world\n");
+    return 0;
+}
+//2. Write a C Program to print the address in multiple lines (new line).
+
+#include <stdio.h>
+int main()
+{
+    printf("Pavani Bansal\n");
+    printf("F block girls hostel\n");
+    printf("Bhidoli,Near dudha devi mandir\n");
+    printf("Dehradun\n");
+    printf("248007\n");
+
+    return 0;
+}
+//3. Write a program that prompts the user to enter their name and age.
+
+#include <stdio.h>
+int main()
+{
+    int age;
+    char name[20];
+    printf("//Pavani Bansal\n");
+    printf("Please enter your age:");
+    scanf("%d",&age);
+    printf("Please enter your name:");
+    scanf("%s",&name);
+    
+    printf("age:%d",age);
+    printf("\nname:%s",name);
+    return 0;
+    
+}
+//4. Write a C program to add two numbers, take number from user.
+#include <stdio.h>
+
+int main()
+{
+    int num1, num2, sum;
+
+    // Asking for input
+    printf("Enter first number: ");
+    scanf("%d", &num1);
+
+    printf("Enter second number: ");
+    scanf("%d", &num2);
+
+    // Calculating sum
+    sum = num1 + num2;
+
+    // Displaying result
+    printf("Sum = %d\n", sum);
+    printf("//PAVANI BANSAL\n");
+
+    return 0;
+}
+
